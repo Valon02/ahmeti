@@ -114,13 +114,13 @@
                 <div class="grid gap-14 md:grid-cols-[1.1fr,1.7fr] items-start">
                     <div class="text-xl leading-relaxed text-slate-800 dark:text-slate-100">
                         <p x-show="isSv()" x-cloak>
-                            Fullstackutvecklare utbildad vid Lunds Tekniska Högskola, med fokus på moderna webbapplikationer.
-                            Van vid att arbeta genom hela kedjan – från idé och krav till driftsatt lösning och vidareutveckling – 
+                            Engagerad och målmedveten fullstackutvecklare utbildad vid Teknikhögskolan i Lund, med erfarenhet av både frontend och backend.
+                            Van vid att arbeta genom hela kedjan – från idé och krav till färdig produkt –
                             med stor vikt vid struktur, kvalitet och ett nära samarbete med användare och beställare.
                         </p>
                         <p x-show="isEn()" x-cloak>
-                            Full-stack developer educated at Lund University Faculty of Engineering (LTH), with a focus on modern web applications.
-                            Experienced in working across the entire lifecycle – from idea and requirements to deployment and continuous improvement – 
+                            Dedicated and goal-oriented full-stack developer educated at Teknikhögskolan in Lund, with experience in both frontend and backend.
+                            Used to working across the entire lifecycle – from idea and requirements to a finished product –
                             with strong emphasis on structure, quality and close collaboration with users and stakeholders.
                         </p>
                     </div>
@@ -128,14 +128,16 @@
                     <div class="space-y-4 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
                         <p x-show="isSv()" x-cloak>
                             Mitt namn är <span class="font-semibold">Valon Ahmeti</span> och jag har ett starkt tekniskt intresse
-                            och en tydlig problemlösningsdriv. Studierna vid Lunds Tekniska Högskola har gett mig en stabil grund
+                            och en tydlig problemlösningsdriv. Studierna vid Teknikhögskolan i Lund har gett mig en stabil grund
                             inom systemutveckling, samtidigt som jag hela tiden strävar efter att utvecklas och hitta effektiva,
-                            hållbara lösningar.
+                            hållbara lösningar. Under min fritid arbetar jag med egna projekt för att utveckla mina tekniska
+                            färdigheter och hålla mig uppdaterad inom nya tekniker.
                         </p>
                         <p x-show="isEn()" x-cloak>
                             My name is <span class="font-semibold">Valon Ahmeti</span> and I have a strong technical interest
-                            and a clear drive for problem solving. My studies at Lund University Faculty of Engineering have given me a solid foundation
+                            and a clear drive for problem solving. My studies at Teknikhögskolan in Lund have given me a solid foundation
                             in software development, while I constantly strive to grow and find efficient and sustainable solutions.
+                            In my spare time I work on my own projects to develop my technical skills and stay up to date with new technologies.
                         </p>
 
                         <p x-show="isSv()" x-cloak>
@@ -152,12 +154,25 @@
                         </p>
 
                         <p x-show="isSv()" x-cloak>
-                            Som person är jag social, nyfiken och samarbetsinriktad. Jag trivs i team där jag både kan bidra med
+                            Jag har praktiserat som utvecklare hos Exini (testautomation med Playwright) och Consid i Ljungby
+                            (kundkontakt, webbutveckling och deployment), och arbetade därefter som Software Developer hos
+                            Bug Agency i Prishtina, Kosovo (maj 2025 – juni 2026), där jag arbetade med både backend och frontend
+                            samt Java-baserad fullstackutveckling.
+                        </p>
+                        <p x-show="isEn()" x-cloak>
+                            I have done internships as a developer at Exini (test automation with Playwright) and Consid in Ljungby
+                            (customer contact, web development and deployment), and then worked as a Software Developer at
+                            Bug Agency in Prishtina, Kosovo (May 2025 – June 2026), working on both backend and frontend
+                            as well as Java-based full-stack development.
+                        </p>
+
+                        <p x-show="isSv()" x-cloak>
+                            Som person är jag social, nyfiken och samarbetsinriktad. Jag trivs i agila team där jag både kan bidra med
                             mina kunskaper och samtidigt lära mig av andra. Jag uppskattar tydlig kommunikation, gillar att ställa
                             frågor och tycker om att ha kontakt med beställare och användare för att förstå behoven på djupet.
                         </p>
                         <p x-show="isEn()" x-cloak>
-                            As a person I am social, curious and collaborative. I enjoy working in teams where I can contribute with
+                            As a person I am social, curious and collaborative. I enjoy working in agile teams where I can contribute with
                             my knowledge and at the same time learn from others. I value clear communication, like to ask questions
                             and enjoy having direct contact with stakeholders and users to really understand their needs.
                         </p>
@@ -175,6 +190,17 @@
                             process – from requirements and design to implementation, testing and continuous improvements.
                         </p>
 
+                        <p x-show="isSv()" x-cloak>
+                            Jag har även egna projekt i PHP och Laravel, bland annat ett bilhandlarsystem med web scraping
+                            där över 1 200 fordonsannonser samlas in, bearbetas och lagras i en egen MySQL-databas med sök-
+                            och filterfunktioner.
+                        </p>
+                        <p x-show="isEn()" x-cloak>
+                            I also have my own projects in PHP and Laravel, including a car dealer system with web scraping
+                            that collects, processes and stores over 1,200 vehicle listings in a custom MySQL database with
+                            search and filtering features.
+                        </p>
+
                         @php
                             $stack = [
                                 'React', 'TypeScript', 'JavaScript',
@@ -182,12 +208,14 @@
 
                                 'Java', 'Spring Boot', 'Spring Security', 'Spring Framework',
 
-                                'REST API',
-                                'HTML', 'CSS', 'Tailwind',
+                                'PHP', 'Laravel',
+
+                                'REST API', 'AJAX',
+                                'HTML', 'CSS', 'Tailwind', 'Alpine.js',
 
                                 'SQL', 'PostgreSQL', 'MySQL', 'MongoDB', 'Firebase',
 
-                                'CI/CD', 'GitHub', 'Playwright'
+                                'CI/CD', 'Git', 'GitHub', 'Playwright'
                             ];
                         @endphp
 
@@ -273,14 +301,98 @@
                                 <span x-show="isSv()" x-cloak>
                                     Skräddarsytt bokningssystem med kalender, tjänster, priskategorier, adminpanel och kundvy –
                                     byggt som en modern webbapp med fokus på enkel, mobilanpassad användarupplevelse.
+                                    Jag ansvarade för allt från kundkontakt och projektplanering till att bygga upp hela sidan.
                                 </span>
                                 <span x-show="isEn()" x-cloak>
                                     Custom booking system with calendar, services, price categories, admin panel and customer view –
                                     built as a modern web app with focus on a simple, mobile-friendly user experience.
+                                    I was responsible for everything from client contact and project planning to building the whole site.
                                 </span>
                             </p>
                             <p class="mt-1 text-[11px] uppercase tracking-[0.18em] text-fuchsia-600 dark:text-fuchsia-400">
-                                React · Node · PostgreSQL
+                                TypeScript · Next.js · React · Firebase
+                            </p>
+                            <p class="text-[11px] uppercase tracking-[0.18em] text-slate-500 dark:text-slate-400">
+                                <a href="https://github.com/Valon02/Barberpage" target="_blank" rel="noopener" @click.stop class="underline decoration-slate-400 hover:text-fuchsia-500">GitHub</a>
+                            </p>
+                        </div>
+                    </article>
+
+                    {{-- Bilhandlare – PHP --}}
+                    <article
+                        class="bg-white dark:bg-[#05081a] rounded-2xl shadow-sm shadow-slate-200/70 dark:shadow-black/50 overflow-hidden flex flex-col hover:-translate-y-1 hover:shadow-xl hover:shadow-fuchsia-500/25 transition cursor-pointer"
+                        @click="window.open('https://bilhandlare.xo.je', '_blank', 'noopener')"
+                    >
+                        <div class="aspect-video bg-linear-to-tr from-fuchsia-500 via-purple-500 to-sky-500"></div>
+                        <div class="p-6 flex flex-col gap-2">
+                            <h3 class="text-xs font-semibold tracking-[0.25em] uppercase text-slate-500 dark:text-slate-400">
+                                <span x-show="isSv()" x-cloak>Bilhandlare · PHP &amp; Web Scraping</span>
+                                <span x-show="isEn()" x-cloak>Car dealer · PHP &amp; Web Scraping</span>
+                            </h3>
+                            <p class="text-sm text-slate-700 dark:text-slate-300">
+                                <span x-show="isSv()" x-cloak>
+                                    Scraper i PHP som automatiskt samlar in och extraherar fordonsannonser från Bilweb.
+                                    Över 1 200 bilannonser bearbetades, strukturerades och lagrades i en egen MySQL-databas,
+                                    med funktioner för att söka, filtrera och hantera fordonsdata efter bland annat märke,
+                                    modell, årsmodell och pris.
+                                </span>
+                                <span x-show="isEn()" x-cloak>
+                                    PHP scraper that automatically collects and extracts vehicle listings from Bilweb.
+                                    Over 1,200 car listings were processed, structured and stored in a custom MySQL database,
+                                    with features to search, filter and manage vehicle data by make, model, model year
+                                    and price, among other things.
+                                </span>
+                            </p>
+                            <p class="mt-1 text-[11px] uppercase tracking-[0.18em] text-fuchsia-600 dark:text-fuchsia-400">
+                                PHP · MySQL · MySQLi · cURL · DOMDocument · AJAX
+                            </p>
+                            <div class="mt-3 flex flex-wrap gap-3">
+                                <a href="https://bilhandlare.xo.je" target="_blank" rel="noopener" @click.stop
+                                   class="inline-flex items-center px-4 py-1.5 rounded-full bg-linear-to-r from-fuchsia-500 to-sky-500 text-white text-[11px] uppercase tracking-[0.18em] shadow-md shadow-fuchsia-500/30 hover:shadow-fuchsia-400/50">
+                                    <span x-show="isSv()" x-cloak>Se live-sidan</span>
+                                    <span x-show="isEn()" x-cloak>View live site</span>
+                                </a>
+                                <a href="https://github.com/Valon02/Bilhandlare/tree/main" target="_blank" rel="noopener" @click.stop
+                                   class="inline-flex items-center px-4 py-1.5 rounded-full border border-slate-300 dark:border-slate-600 text-[11px] uppercase tracking-[0.18em] text-slate-700 dark:text-slate-200 hover:border-fuchsia-500/70 hover:text-fuchsia-500">
+                                    GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    {{-- Bug Agency --}}
+                    <article
+                        class="bg-white dark:bg-[#05081a] rounded-2xl shadow-sm shadow-slate-200/70 dark:shadow-black/50 overflow-hidden flex flex-col hover:-translate-y-1 hover:shadow-xl hover:shadow-sky-500/25 transition cursor-pointer"
+                        @click="bugOpen = true"
+                    >
+                        <div class="relative aspect-video overflow-hidden">
+                            <img
+                                src="{{ asset('images/frisor/Bug/bugger.jpg') }}"
+                                class="absolute inset-0 w-full h-full object-cover"
+                                loading="lazy"
+                                alt="Bug Agency, Prishtina"
+                            >
+                            <div class="absolute inset-0 bg-linear-to-t from-black/40 via-black/10 to-transparent pointer-events-none"></div>
+                        </div>
+                        <div class="p-6 flex flex-col gap-2">
+                            <h3 class="text-xs font-semibold tracking-[0.25em] uppercase text-slate-500 dark:text-slate-400">
+                                <span x-show="isSv()" x-cloak>Bug Agency · Software Developer</span>
+                                <span x-show="isEn()" x-cloak>Bug Agency · Software Developer</span>
+                            </h3>
+                            <p class="text-sm text-slate-700 dark:text-slate-300">
+                                <span x-show="isSv()" x-cloak>
+                                    Maj 2025 – juni 2026 i Prishtina, Kosovo. Praktisk erfarenhet av Java och fullstackutveckling
+                                    med både backend och frontend. Anpassade tekniska lösningar efter projektkrav, arbetade med
+                                    felsökning och problemlösning och samarbetade nära med utvecklingsteamet.
+                                </span>
+                                <span x-show="isEn()" x-cloak>
+                                    May 2025 – June 2026 in Prishtina, Kosovo. Hands-on experience with Java and full-stack development
+                                    across both backend and frontend. Adapted technical solutions to project requirements, worked with
+                                    troubleshooting and problem solving and collaborated closely with the development team.
+                                </span>
+                            </p>
+                            <p class="mt-1 text-[11px] uppercase tracking-[0.18em] text-sky-600 dark:text-sky-400">
+                                Java · Backend · Frontend
                             </p>
                         </div>
                     </article>
@@ -319,11 +431,12 @@
                             </h3>
                             <p class="text-sm text-slate-700 dark:text-slate-300">
                                 <span x-show="isSv()" x-cloak>
-                                    Erfarenhet av Playwright, automatiserade tester och CI/CD-pipelines. Fokus på kvalitet,
-                                    snabb feedback och stabila releaser.
+                                    Erfarenhet av Playwright med TypeScript, automatiserade tester och CI/CD-pipelines i en miljö
+                                    för Software as a Medical Device (Exini). Fokus på kvalitet, snabb feedback och stabila releaser.
                                 </span>
                                 <span x-show="isEn()" x-cloak>
-                                    Experience with Playwright, automated tests and CI/CD pipelines. Focus on quality,
+                                    Experience with Playwright and TypeScript, automated tests and CI/CD pipelines in a
+                                    Software as a Medical Device environment (Exini). Focus on quality,
                                     fast feedback and stable releases.
                                 </span>
                             </p>
@@ -359,11 +472,11 @@
                         </h3>
                         <p class="text-sm text-slate-600">
                             <span x-show="isSv()" x-cloak>
-                                React.js, TypeScript, JavaScript, Next.js, HTML, CSS, Tailwind, AngularJS.
+                                React.js, TypeScript, JavaScript, Next.js, HTML, CSS, Tailwind, Alpine.js, AJAX, AngularJS.
                                 Fokus på responsiva och användarvänliga gränssnitt.
                             </span>
                             <span x-show="isEn()" x-cloak>
-                                React.js, TypeScript, JavaScript, Next.js, HTML, CSS, Tailwind, AngularJS.
+                                React.js, TypeScript, JavaScript, Next.js, HTML, CSS, Tailwind, Alpine.js, AJAX, AngularJS.
                                 Focus on responsive and user-friendly interfaces.
                             </span>
                         </p>
@@ -378,12 +491,12 @@
                         </h3>
                         <p class="text-sm text-slate-600">
                             <span x-show="isSv()" x-cloak>
-                                Java, Spring Boot, Spring Security, Spring Framework, Node.js, REST-API:er, JSON,
-                                strukturerad systemutveckling och testning.
+                                Java, Spring Boot, Spring Security, Spring Framework, PHP, Laravel, Node.js, REST-API:er, JSON,
+                                web scraping (cURL, DOMDocument/DOMXPath), strukturerad systemutveckling och testning.
                             </span>
                             <span x-show="isEn()" x-cloak>
-                                Java, Spring Boot, Spring Security, Spring Framework, Node.js, REST APIs, JSON,
-                                structured software development and testing.
+                                Java, Spring Boot, Spring Security, Spring Framework, PHP, Laravel, Node.js, REST APIs, JSON,
+                                web scraping (cURL, DOMDocument/DOMXPath), structured software development and testing.
                             </span>
                         </p>
                     </div>
@@ -397,11 +510,11 @@
                         </h3>
                         <p class="text-sm text-slate-600">
                             <span x-show="isSv()" x-cloak>
-                                SQL, MySQL, PostgreSQL, MongoDB, Firebase, GitHub.
+                                SQL, MySQL (MySQLi), PostgreSQL, MongoDB, Firebase, Git, GitHub.
                                 Stabil datahantering och strukturerade datamodeller.
                             </span>
                             <span x-show="isEn()" x-cloak>
-                                SQL, MySQL, PostgreSQL, MongoDB, Firebase, GitHub.
+                                SQL, MySQL (MySQLi), PostgreSQL, MongoDB, Firebase, Git, GitHub.
                                 Solid data handling and well-structured data models.
                             </span>
                         </p>
@@ -420,11 +533,11 @@
                         </h3>
                         <p class="text-sm text-slate-600">
                             <span x-show="isSv()" x-cloak>
-                                Scrum, Kanban, agil utveckling, CI/CD, projektplanering, kravinsamling, kunddialog
+                                Scrum, Kanban, agil utveckling, testautomation, CI/CD, projektplanering, kravinsamling, kunddialog
                                 och kontinuerlig förbättring.
                             </span>
                             <span x-show="isEn()" x-cloak>
-                                Scrum, Kanban, agile development, CI/CD, project planning, requirements gathering,
+                                Scrum, Kanban, agile development, test automation, CI/CD, project planning, requirements gathering,
                                 customer dialogue and continuous improvement.
                             </span>
                         </p>
@@ -454,28 +567,28 @@
                                 'title_en' => 'Frontend',
                                 'tag_sv'   => 'React · TypeScript · JavaScript',
                                 'tag_en'   => 'React · TypeScript · JavaScript',
-                                'body_sv'  => 'React.js · TypeScript · JavaScript · Next.js · HTML · CSS · Tailwind · AngularJS.',
-                                'body_en'  => 'React.js · TypeScript · JavaScript · Next.js · HTML · CSS · Tailwind · AngularJS.',
+                                'body_sv'  => 'React.js · TypeScript · JavaScript · Next.js · HTML · CSS · Tailwind · Alpine.js · AJAX · AngularJS.',
+                                'body_en'  => 'React.js · TypeScript · JavaScript · Next.js · HTML · CSS · Tailwind · Alpine.js · AJAX · AngularJS.',
                                 'accent'   => 'from-fuchsia-500 to-sky-500',
                             ],
                             [
                                 'index' => '02',
                                 'title_sv' => 'Backend & API',
                                 'title_en' => 'Backend & API',
-                                'tag_sv'   => 'Java · Spring Boot · REST',
-                                'tag_en'   => 'Java · Spring Boot · REST',
-                                'body_sv'  => 'Java · Spring Boot · Spring Security · Spring Framework · Node.js · REST-API:er · JSON · säker backendutveckling.',
-                                'body_en'  => 'Java · Spring Boot · Spring Security · Spring Framework · Node.js · REST APIs · JSON · secure backend development.',
+                                'tag_sv'   => 'Java · Spring Boot · PHP · REST',
+                                'tag_en'   => 'Java · Spring Boot · PHP · REST',
+                                'body_sv'  => 'Java · Spring Boot · Spring Security · Spring Framework · PHP · Laravel · Node.js · REST-API:er · JSON · web scraping (cURL, DOMDocument/DOMXPath) · säker backendutveckling.',
+                                'body_en'  => 'Java · Spring Boot · Spring Security · Spring Framework · PHP · Laravel · Node.js · REST APIs · JSON · web scraping (cURL, DOMDocument/DOMXPath) · secure backend development.',
                                 'accent'   => 'from-sky-500 to-emerald-400',
                             ],
                             [
                                 'index' => '03',
                                 'title_sv' => 'Databaser',
                                 'title_en' => 'Databases',
-                                'tag_sv'   => 'SQL · Mongo · GitHub',
-                                'tag_en'   => 'SQL · Mongo · GitHub',
-                                'body_sv'  => 'SQL · PostgreSQL · MySQL · MongoDB · Firebase · GitHub.',
-                                'body_en'  => 'SQL · PostgreSQL · MySQL · MongoDB · Firebase · GitHub.',
+                                'tag_sv'   => 'SQL · MySQL · Mongo · Git',
+                                'tag_en'   => 'SQL · MySQL · Mongo · Git',
+                                'body_sv'  => 'SQL · MySQL (MySQLi) · PostgreSQL · MongoDB · Firebase · Git · GitHub.',
+                                'body_en'  => 'SQL · MySQL (MySQLi) · PostgreSQL · MongoDB · Firebase · Git · GitHub.',
                                 'accent'   => 'from-emerald-400 to-lime-300',
                             ],
                         ];
@@ -518,11 +631,11 @@
                             </h3>
                             <p class="text-sm text-slate-300 mt-1">
                                 <span x-show="isSv()" x-cloak>
-                                    Scrum, Kanban, agil utveckling, CI/CD, projektplanering, kravinsamling,
+                                    Scrum, Kanban, agil utveckling, testautomation, CI/CD, projektplanering, kravinsamling,
                                     kunddialog och kontinuerlig förbättring.
                                 </span>
                                 <span x-show="isEn()" x-cloak>
-                                    Scrum, Kanban, agile development, CI/CD, project planning, requirements gathering,
+                                    Scrum, Kanban, agile development, test automation, CI/CD, project planning, requirements gathering,
                                     customer dialogue and continuous improvement.
                                 </span>
                             </p>
@@ -659,6 +772,38 @@
                 >
                     ›
                 </button>
+            </div>
+        </div>
+    </div>
+
+    {{-- BUG AGENCY-BILD OVERLAY --}}
+    <div
+        x-show="bugOpen"
+        x-cloak
+        x-transition.opacity
+        class="fixed inset-0 z-50 bg-black/90 backdrop-blur-md flex items-center justify-center px-4"
+        @click.self="bugOpen = false"
+        @keydown.escape.window="bugOpen = false"
+    >
+        <div class="relative max-w-5xl w-full mx-auto bg-[#020014] border border-slate-700 rounded-2xl shadow-2xl overflow-hidden">
+            <div class="flex items-center justify-between px-6 py-4 border-b border-slate-800">
+                <span class="text-xs tracking-[0.3em] uppercase text-slate-400">Bug Agency · Prishtina</span>
+                <button
+                    type="button"
+                    class="text-[11px] tracking-[0.25em] uppercase text-slate-300 hover:text-fuchsia-400"
+                    @click="bugOpen = false"
+                >
+                    <span x-show="isSv()" x-cloak>Stäng</span>
+                    <span x-show="isEn()" x-cloak>Close</span>
+                </button>
+            </div>
+
+            <div class="bg-black flex items-center justify-center max-h-[80vh]">
+                <img
+                    src="{{ asset('images/frisor/Bug/bugger.jpg') }}"
+                    class="max-h-[80vh] w-full object-contain"
+                    alt="Bug Agency, Prishtina"
+                >
             </div>
         </div>
     </div>
@@ -866,6 +1011,9 @@
                 // galleri (alla bilder inkl databas)
                 galleryOpen: false,
                 galleryIndex: 0,
+
+                // Bug Agency-bild (helbild)
+                bugOpen: false,
                 galleryImages: [
                     "/images/frisor/bild 2.png",
                     "/images/frisor/bild 3.png",
